@@ -5,7 +5,7 @@ Welcome. At this site, you can get information about my portfolio and areas of r
 ## Compatibility test
 > I don't feel part of the elite but enjoy understanding that greedy approaches can trap genetic algorithms in local minimums. I usually struggle with high-frequencies in life but have learnt to apply a low-pass filter from time-to-time. I suspect from solutions that treat every problem as a linear time-invariant system easy-to-fix. Extrapolation is my hobby, except when running quality checks. I like to understand how blinking signals work behind the scene, instead of just feeding them into a black-box gradient approach. 
 > 
-> If this all makes sense to you, you've just confirmed we speak the same language. If not, don't worry; it just means I may look I'm finding meaning in life when I'm actually working -or, quite possibly- doing both... (adapted from Stéphane Pidgeon's compatibility test).
+> If this all makes sense to you, you've just confirmed we speak the same language. If not, don't worry; it just means I may look I'm finding meaning in life when I'm actually working -or, quite possibly- doing both... (adapted from [Stéphane Pidgeon's compatibility test](https://stephanepigeon.com/biography.php)).
 
 ## Software quality
 Since 2013, I have been working in software testing, performing end-to-end functional automation and manual verifications in web technologies. I am familiar with Selenium Webdriver (DotNet, Python, Java), Playwright (TS/JS), Appium, and performance. Also, generative AI with Cursor. On 2024 I obtained the ISTQB CTFL 4.0 certification. Please take a look at my automation portfolio on [https://github.com/juanfonsecasolis-automation](https://github.com/juanfonsecasolis-automation). 
